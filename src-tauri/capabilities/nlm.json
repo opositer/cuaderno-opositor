@@ -1,0 +1,17 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "nlm-bot",
+  "description": "Ventana autom\u00e1tica de NotebookLM: solo puede devolver resultados a la app",
+  "windows": [
+    "nlm-bot"
+  ],
+  "remote": {
+    "urls": [
+      "https://notebook.google.com/*",
+      "https://notebooklm.google.com/*"
+    ]
+  },
+  "permissions": [
+    "allow-nlm-report"
+  ]
+}

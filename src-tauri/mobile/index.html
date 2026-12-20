@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Opositor">
+<meta name="theme-color" content="#0b1020">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="__MANIFEST__">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<link rel="stylesheet" href="/app.css">
+<title>Cuaderno del opositor</title>
+</head>
+<body>
+<header id="top"><h1 id="ttl">Opositor</h1><span id="net" class="net" hidden>Sin conexión</span></header>
+<main id="view" aria-live="polite"></main>
+<section id="player" hidden aria-label="Reproductor">
+  <div class="pl-info" data-act="goclase"><b id="plTitle"></b><small id="plSub"></small></div>
+  <input id="plSeek" type="range" min="0" max="1000" value="0" aria-label="Posición">
+  <div class="pl-row">
+    <small id="plCur">0:00</small>
+    <button class="pl-btn" data-act="back" aria-label="Atrás 15 segundos">↺15</button>
+    <button class="pl-btn big" data-act="toggle" id="plPlay" aria-label="Reproducir">▶</button>
+    <button class="pl-btn" data-act="fwd" aria-label="Adelante 30 segundos">30↻</button>
+    <button class="pl-btn" data-act="speed" id="plSpeed" aria-label="Velocidad">1×</button>
+    <small id="plDur">0:00</small>
+  </div>
+</section>
+<nav id="tabs">
+  <a href="#hoy" data-tab="hoy"><span>☀️</span>Hoy</a>
+  <a href="#clase" data-tab="clase"><span>🎧</span>Clase</a>
+  <a href="#temas" data-tab="temas"><span>📚</span>Temas</a>
+  <a href="#test" data-tab="test"><span>✅</span>Test</a>
+</nav>
+<audio id="audio" preload="metadata" playsinline></audio>
+<script src="/app.js"></script>
+</body>
+</html>
