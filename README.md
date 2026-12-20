@@ -165,3 +165,7 @@ cargo test
 Si publicas tu propia versión, cambia `identifier` en `tauri.conf.json` y `SERVICE` en `google.rs` para que no comparta datos con esta.
 
 El temario de academias y editoriales suele tener derechos de autor: no lo subas al repositorio. El `.gitignore` ya excluye los nombres habituales de datos y credenciales.
+
+## Licencia
+
+[MIT](LICENSE).
